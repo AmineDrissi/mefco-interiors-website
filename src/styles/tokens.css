@@ -1,0 +1,72 @@
+/* Design tokens — dark/light themes, fonts, spacing, shadows. */
+
+:root {
+  /* Dark cinematic palette — matches the kitchen frame black bg + warm interior light */
+  --void: #060504;
+  --ink: #0b0908;
+  --surface: #131110;
+  --surface-2: #1b1815;
+  --line: #ffffff14;
+  --line-2: #ffffff22;
+  --line-3: #ffffff40;
+
+  --bone: #f1ece3;
+  --bone-2: #d9d2c5;
+  --ash: #8b8377;
+  --ash-2: #5d564e;
+  --dust: #3a3530;
+
+  --terracotta: #c46640;
+  --terracotta-2: #e0814f;
+  --brass: #c9a86a;
+  --sage: #7a8a6e;
+  --warm-light: #e8b97a;
+
+  --grain-blend: overlay;
+  --grain-opacity: 0.08;
+  --vignette: radial-gradient(ellipse at center, transparent 50%, #00000080 100%);
+  --scrim-start: rgba(11, 9, 8, 0);
+  --scrim-end: rgba(11, 9, 8, 0.6);
+  --topbar-blur: rgba(11, 9, 8, 0.7);
+  --shadow-soft: rgba(0, 0, 0, 0.6);
+  --shadow-deep: rgba(0, 0, 0, 0.55);
+
+  --font-display: 'Instrument Serif', 'Times New Roman', serif;
+  --font-body: 'Manrope', -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-mono: 'JetBrains Mono', ui-monospace, monospace;
+
+  --pad-x: clamp(20px, 4vw, 64px);
+  --max-w: 1480px;
+}
+
+/* LIGHT MODE — paper & ink, kitchen treated as a dark vitrine */
+[data-theme='light'] {
+  --void: #dcd2bd;
+  --ink: #f3eee4;
+  --surface: #ece5d5;
+  --surface-2: #e2d8c4;
+  --line: #1a181518;
+  --line-2: #1a181530;
+  --line-3: #1a181555;
+
+  --bone: #1a1815;
+  --bone-2: #2c2823;
+  --ash: #6b645a;
+  --ash-2: #4b453e;
+  --dust: #bfb7a6;
+
+  --terracotta: #b5562f;
+  --terracotta-2: #8e3f1f;
+  --brass: #a8854a;
+  --sage: #5e7a4e;
+  --warm-light: #c5915a;
+
+  --grain-blend: multiply;
+  --grain-opacity: 0.06;
+  --vignette: radial-gradient(ellipse at center, transparent 55%, #1a181518 100%);
+  --scrim-start: rgba(243, 238, 228, 0);
+  --scrim-end: rgba(243, 238, 228, 0.85);
+  --topbar-blur: rgba(243, 238, 228, 0.78);
+  --shadow-soft: rgba(26, 24, 21, 0.18);
+  --shadow-deep: rgba(26, 24, 21, 0.35);
+}

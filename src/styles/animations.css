@@ -1,0 +1,37 @@
+/* Shared keyframes used across components. */
+
+@keyframes grainShift {
+  0% { transform: translate(0, 0); }
+  12% { transform: translate(-2%, 1%); }
+  25% { transform: translate(3%, -2%); }
+  37% { transform: translate(-1%, 2%); }
+  50% { transform: translate(2%, 2%); }
+  62% { transform: translate(-3%, -1%); }
+  75% { transform: translate(1%, -3%); }
+  87% { transform: translate(-2%, 2%); }
+  100% { transform: translate(0, 0); }
+}
+
+@keyframes marquee {
+  from { transform: translateX(0); }
+  to { transform: translateX(-50%); }
+}
+
+@keyframes spin {
+  to { transform: rotate(360deg); }
+}
+
+@keyframes drip {
+  0% { top: -100%; }
+  60%, 100% { top: 100%; }
+}
+
+@keyframes pulse {
+  0%, 100% { opacity: 1; transform: scale(1); }
+  50% { opacity: 0.55; transform: scale(0.85); }
+}
+
+@keyframes mefco-wave {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(calc(-1 * var(--amp))); }
+}
